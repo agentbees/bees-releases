@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.19 (2026-12-28)
 
 - **New homes for downloads and the Claude Code plugin.** Release files, the install scripts, the Homebrew tap, the
   Scoop bucket, the JBang catalog and the user docs are now in
